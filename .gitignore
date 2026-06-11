@@ -1,0 +1,3 @@
+# Mesh samples are distributed via GitHub Releases (too heavy for the repo).
+# The input image and samples/README.md gallery index stay in-repo.
+samples/*.glb

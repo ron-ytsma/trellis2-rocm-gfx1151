@@ -1,0 +1,3 @@
+FROM trellis2-gfx1151
+COPY CuMesh-patched /tmp/CuMeshFix
+RUN cd /tmp/CuMeshFix && GPU_ARCHS=gfx1151 pip install . --no-build-isolation --force-reinstall --no-deps && rm -rf /tmp/CuMeshFix
